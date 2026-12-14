@@ -35,6 +35,10 @@ jobs:
         run: |
           pip install -q pillow
           python3 tools/gen_frames.py "$GITHUB_WORKSPACE/rasmlar"
+      - name: Ilova ikonkasi (Gemini rasmi)
+        working-directory: build/Sihat
+        run: |
+          if [ -f tools/gen_icon.py ]; then python3 tools/gen_icon.py; fi
       - name: Ovoz fayllari (o'zbekcha murabbiy)
         continue-on-error: true
         working-directory: build/Sihat
